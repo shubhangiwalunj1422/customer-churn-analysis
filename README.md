@@ -100,3 +100,14 @@ pip install -r Requirements.txt
 
 ## Conclusion
 This project uses Machine Learning to identify potential customer churn and provides business insights that can help improve customer retention.
+
+## How to Run the Project
+
+1. Clone or download the repository.
+2. Install dependencies using:
+   pip install -r Requirements.txt
+3. Open the project folder.
+4. Navigate to the src folder.
+5. Run the training script:
+   python Train.py
+6. Check the model evaluation results and generated prediction CSV in the reports folder.
