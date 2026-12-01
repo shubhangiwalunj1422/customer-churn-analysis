@@ -27,30 +27,30 @@ This project focuses on analyzing customer churn and predicting which customers 
 
 ## Project Structure
 ```text
-Customer_Churn_Analysis/
+customer_churn_analysis/
 │
 ├── data/
 │   ├── raw/
 │   └── processed/
 │
 ├── notebooks/
-│   ├── 01_Data_Understanding
-│   ├── 02_Data_Cleaning
-│   ├── 03_EDA
-│   ├── 04_Modelling
-│   └── 05_Business_Insights
+│   ├── 01_Data_Understanding.ipynb
+│   ├── 02_Data_cleaning.ipynb
+│   ├── 03_EDA.ipynb
+│   ├── 04_Modelling.ipynb
+│   └── 05_Buisness_Insights.ipynb
 │
 ├── src/
-│   ├── cleaning.py
-│   ├── features.py
-│   ├── train.py
-│   └── evaluate.py
+│   ├── Cleaning.py
+│   ├── Features.py
+│   ├── Train.py
+│   └── evalute.py
 │
 ├── models/
 ├── reports/
-├── requirements.txt
+├── Requirements.txt
 └── README.md
-```
+
 ## Feature Engineering
 The following features were created to improve model performance:
 - Tickets per Month
@@ -95,6 +95,14 @@ Install the required libraries:
 ```bash
 pip install -r requirements.txt
 ```
+## Project Deliverables
+- Cleaned Customer Dataset
+- Data Quality Assessment Report
+- EDA Notebook
+- Trained Machine Learning Model
+- Model Evaluation Report
+- Business Insights and Recommendations
+- Customer Churn Prediction Output
 
 ## Conclusion
 This project helps identify customers who are likely to churn and provides useful insights and recommendations to improve customer retention.

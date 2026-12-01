@@ -44,10 +44,8 @@ GridSearchCV was used to find the best Random Forest parameters.
 
 **Tuned Random Forest:**
 
-```text
-[[832 372]
- [125 277]]
-```
+[[846 358]
+ [150 252]]
 
 ## 8. Conclusion
 The tuned Random Forest model achieved a churn recall of 69%, compared to 39% in the initial Random Forest model.
@@ -63,8 +61,9 @@ Although accuracy decreased, the tuned model identifies more customers who are l
 | Churn F1 Score | - | 50.35% |
 | ROC-AUC | 73.65% | 73.20% |
 
+
 ### Conclusion
 
-The new feature-engineered Random Forest model achieved lower accuracy but improved churn recall from 39% to 63.18%.
+The latest feature-engineered Random Forest model achieved 68.37% accuracy and 62.69% churn recall.
 
-This means the new model can identify more customers who are likely to churn. However, it also produces more false positive predictions. Since identifying potential churn customers is important, the new model provides better churn detection.
+Although accuracy is lower, the model identifies more potential churn customers. However, it also produces false positive predictions. The model can support customer retention activities by helping businesses identify customers who may be likely to churn.
