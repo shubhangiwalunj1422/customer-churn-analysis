@@ -1,4 +1,3 @@
-
 # Model Evaluation Report
 
 ## 1. Project Details
@@ -14,7 +13,7 @@
 ## 3. Model Performance
 
 | Metric | Logistic Regression | Random Forest |
-|---|---:|---:|
+
 | Accuracy | 76.96% | 73.66% |
 | ROC-AUC | 74.51% | 73.65% |
 | Churn Precision | 59% | 47% |
@@ -33,37 +32,22 @@ GridSearchCV was used to find the best Random Forest parameters.
 - Best max_depth: 10
 - Best F1-Score: 50.27%
 
-## 6. Tuned Model Performance
+## 6. Latest Model Performance
 
-- Accuracy: 69%
-- Churn Precision: 43%
-- Churn Recall: 69%
-- Churn F1-Score: 53%
+- Accuracy: 68.24%
+- Churn Precision: 41%
+- Churn Recall: 63%
+- Churn F1-Score: 50%
+- ROC-AUC: 73.05%
 
 ## 7. Confusion Matrix
 
-**Tuned Random Forest:**
+**Latest Random Forest:**
 
-[[846 358]
- [150 252]]
+[[843 361]
+ [149 253]]
+
 
 ## 8. Conclusion
-The tuned Random Forest model achieved a churn recall of 69%, compared to 39% in the initial Random Forest model.
 
-Although accuracy decreased, the tuned model identifies more customers who are likely to churn. Therefore, it can be useful for customer retention activities.
-
-## Model Comparison – Feature Engineered Random Forest
-
-| Metric | Old Random Forest | New Random Forest |
-|---|---:|---:|
-| Accuracy | 73.66% | 68.80% |
-| Churn Recall | 39.00% | 63.18% |
-| Churn F1 Score | - | 50.35% |
-| ROC-AUC | 73.65% | 73.20% |
-
-
-### Conclusion
-
-The latest feature-engineered Random Forest model achieved 68.37% accuracy and 62.69% churn recall.
-
-Although accuracy is lower, the model identifies more potential churn customers. However, it also produces false positive predictions. The model can support customer retention activities by helping businesses identify customers who may be likely to churn.
+The latest Random Forest model achieved 68.24% accuracy and 63% churn recall. The model identifies more potential churn customers, although it also produces some false positive predictions. It can support customer retention activities by identifying customers who may be likely to churn.

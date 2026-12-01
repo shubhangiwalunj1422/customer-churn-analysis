@@ -6,25 +6,36 @@ from Features import create_features
 
 def train_model(df):
 
-    df = create_features(df)
-
-    X = df.drop(columns=[
-        'customer_id', 'signup_date', 'churn_date',
-        'churn_reason', 'churn'
-    ], errors='ignore')
-
     y = df['churn'].astype(str).str.strip().str.lower().map({
         'no': 0, 'yes': 1
     })
 
-    X = pd.get_dummies(X, drop_first=True, dtype=int)
+    valid = y.notna()
+    df = df.loc[valid].copy()
+    y = y.loc[valid]
 
-    X_train, X_test, y_train, y_test = train_test_split(
-        X, y,
+    train_df, test_df, y_train, y_test = train_test_split(
+        df, y,
         test_size=0.2,
         random_state=42,
         stratify=y
     )
+
+    train_df = create_features(train_df)
+    test_df = create_features(test_df)
+
+    drop_cols = [
+        'customer_id', 'signup_date',
+        'churn_date', 'churn_reason', 'churn'
+    ]
+
+    X_train = train_df.drop(columns=drop_cols, errors='ignore')
+    X_test = test_df.drop(columns=drop_cols, errors='ignore')
+
+    X_train = pd.get_dummies(X_train, drop_first=True, dtype=int)
+    X_test = pd.get_dummies(X_test, drop_first=True, dtype=int)
+
+    X_test = X_test.reindex(columns=X_train.columns, fill_value=0)
 
     model = RandomForestClassifier(
         n_estimators=200,
