@@ -3,6 +3,7 @@ import joblib
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from Features import create_features
+from evalute import evaluate_model
 
 def train_model(df):
 
@@ -47,5 +48,11 @@ def train_model(df):
     model.fit(X_train, y_train)
 
     joblib.dump(model, '../models/best_churn_model.pkl')
+    evaluate_model(model, X_test, y_test)
 
     return model, X_test, y_test
+
+
+if __name__ == "__main__":
+    df = pd.read_csv("../data/processed/customer_churn_cleaned.csv")
+    train_model(df)
