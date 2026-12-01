@@ -1,16 +1,15 @@
-
 # Customer Churn Analysis and Prediction System
 
 ## Project Overview
-This project focuses on analyzing customer churn and predicting which customers are likely to leave the service using Machine Learning.
+This project focuses on analyzing customer churn and predicting which customers are likely to leave a service using Machine Learning techniques.
 
 ## Project Objectives
 - Understand customer behavior.
 - Clean and preprocess customer data.
 - Perform Exploratory Data Analysis (EDA).
 - Build machine learning models.
-- Identify important factors affecting customer churn.
-- Provide business recommendations to reduce churn.
+- Identify factors affecting customer churn.
+- Provide business recommendations to improve customer retention.
 
 ## Technologies Used
 - Python
@@ -25,62 +24,42 @@ This project focuses on analyzing customer churn and predicting which customers 
 1. Logistic Regression
 2. Random Forest Classifier
 
-## Project Structure
-```text
-customer_churn_analysis/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│   ├── 01_Data_Understanding.ipynb
-│   ├── 02_Data_cleaning.ipynb
-│   ├── 03_EDA.ipynb
-│   ├── 04_Modelling.ipynb
-│   └── 05_Buisness_Insights.ipynb
-│
-├── src/
-│   ├── Cleaning.py
-│   ├── Features.py
-│   ├── Train.py
-│   └── evalute.py
-│
-├── models/
-├── reports/
-├── Requirements.txt
-└── README.md
-
 ## Feature Engineering
-The following features were created to improve model performance:
+The following features were created:
 - Tickets per Month
 - Price per Usage Hour
 - Tenure Band
 - Engagement Score
 
-## Model Performance
+## Latest Model Performance
 
-| Metric | Old Random Forest | Feature-Engineered Random Forest |
-|---|---:|---:|
-| Accuracy | 73.66% | 68.80% |
-| Recall | 39.00% | 63.18% |
-| F1-Score | - | 50.35% |
-| ROC-AUC | 73.65% | 73.20% |
+| Metric | Random Forest |
+|---|---:|
+| Accuracy | 68.24% |
+| Precision | 41% |
+| Recall | 63% |
+| F1-Score | 50% |
+| ROC-AUC | 73.05% |
 
-The feature-engineered model improves churn detection by identifying more potential churn customers.
+The model identifies approximately 63% of actual churn customers in the test dataset.
 
 ## Model Evaluation
-The models are evaluated using:
+The model was evaluated using:
 - Accuracy
 - Precision
 - Recall
 - F1-Score
 - ROC-AUC
 - Confusion Matrix
-- Cross-Validation
+
+Confusion Matrix:
+```text
+[[843 361]
+ [149 253]]
+```
 
 ## Business Insights
-The project analyzes churn based on:
+The project analyzes customer churn based on:
 - Plan Type
 - Billing Cycle
 - City Tier
@@ -88,21 +67,36 @@ The project analyzes churn based on:
 - Customer Tenure
 - Customer Channel
 
+## Project Structure
+```text
+customer_churn_analysis/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── notebooks/
+├── src/
+├── models/
+├── reports/
+├── Requirements.txt
+└── README.md
+```
+
 ## Installation
 
 Install the required libraries:
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 ```
+
 ## Project Deliverables
 - Cleaned Customer Dataset
 - Data Quality Assessment Report
-- EDA Notebook
+- EDA Notebooks
 - Trained Machine Learning Model
 - Model Evaluation Report
-- Business Insights and Recommendations
+- Business Insights Report
 - Customer Churn Prediction Output
 
 ## Conclusion
-This project helps identify customers who are likely to churn and provides useful insights and recommendations to improve customer retention.
+This project uses Machine Learning to identify potential customer churn and provides business insights that can help improve customer retention.
